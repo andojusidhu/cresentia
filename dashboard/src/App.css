@@ -1,0 +1,388 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Make full height for body and html */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f9fbfd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main app container centers content */
+.app {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  width: 90vw; /* responsive width */
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Remove margin-top/margin-bottom */
+}
+
+/* Heading stays centered */
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #004e8c;
+}
+
+/* Tasks container: side by side, centered horizontally */
+.tasks-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+
+  justify-content: center; /* center horizontally */
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Task cards flex-grow to fit nicely */
+.task-card {
+  background: #e8f0fe;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 71, 172, 0.15);
+  flex: 1 1 400px;
+  transition: box-shadow 0.3s ease;
+  max-width: 420px;
+}
+
+.task-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 71, 172, 0.3);
+}
+
+/* Rest of the styles remain same... */
+/* ... */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f4f8;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.questions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.question-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.question-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.question-text {
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center; /* horizontal center */
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 15px 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.result {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.correct {
+  color: green;
+}
+
+.incorrect {
+  color: red;
+}
+.task-description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.task-reveal {
+  margin-top: 15px;
+  padding: 10px;
+  background: #e0ffe0;
+  border-left: 4px solid green;
+  font-size: 14px;
+  border-radius: 5px;
+  color: #2e7d32;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.clue {
+  font-size: 18px;
+  color: #444;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #f9fbfd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 15px 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #004e8c;
+}
+
+.task-card {
+  background: #e8f0fe;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 71, 172, 0.15);
+  margin-bottom: 25px;
+  transition: box-shadow 0.3s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 71, 172, 0.3);
+}
+
+.task-card h2 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.task-description {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #222;
+  line-height: 1.4;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+ 
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #f9fbfd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 15px 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #004e8c;
+}
+
+/* Container that holds main + sub task side by side */
+.tasks-container {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+
+  justify-content: center;  /* Center horizontally */
+  align-items: flex-start;  /* Align top edges */
+}
+
+
+/* Each task card styling */
+.task-card {
+  background: #e8f0fe;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 71, 172, 0.15);
+  flex: 1 1 400px; /* flexible but min ~400px */
+  transition: box-shadow 0.3s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 71, 172, 0.3);
+}
+
+.task-card h2 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.task-description {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #222;
+  line-height: 1.4;
+}
+
+input[type='text'] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 2px solid #bbb;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease;
+}
+
+input[type='text']:focus {
+  border-color: #0056b3;
+  outline: none;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+/* Completed tasks list */
+.completed-tasks {
+  margin-top: 15px;
+}
+
+.completed-tag {
+  background: #dff0d8;
+  color: #3c763d;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Different color for main and sub task completions */
+.main-completed {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.sub-completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* Final container styling */
+.final-container {
+  background: #fff3cd;
+  border-left: 6px solid #ffeeba;
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  color: #856404;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 800px) {
+  .tasks-container {
+    flex-direction: column;
+  }
+}
